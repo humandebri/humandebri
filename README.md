@@ -2,34 +2,31 @@
 
 I'm **hude** ([@humandebri](https://github.com/humandebri)) — a backend / full-stack & AI engineer based in Japan.
 
-I build across **AI & coding agents, systems/storage infrastructure, and CAD tooling** — primarily in **Rust, TypeScript, and Python**.
+I build **AI & coding agent tooling, full-stack web apps, systems/storage infrastructure, and Git-native CAD** — primarily in **Rust, TypeScript, and Python**.
 
 ## Tech Stack
 
 - **Core**: Rust, TypeScript, Python
-- **Web / Backend / Infra**: React, Hono, Cloudflare Workers / Durable Objects, SQLite, Wasm, GitHub Actions
-- **AI / Verification**: Quantized LLM & Embedding Inference (Rust/Wasm, Python), Agent Workflows, Formal Verification (Z3, Lean 4, Verus, Kani)
-- **Other**: Swift (iOS / macOS), Solidity
+- **Web / Backend / Cloud**: React, TanStack Start, Hono, Cloudflare Workers / D1 / R2, Durable Objects, SQLite, Wasm, GitHub Actions
+- **AI / Verification**: Quantized LLM & Embedding Inference (Rust/Wasm, Python), Agent Workflows, Formal Verification (Z3, cvc5, Quint, Verus, Kani, Lean 4)
+- **Other**: Swift (iOS / macOS), MapLibre
 
 ## AI & Agent Engineering
 
-- 🧠 [ic-imajev](https://github.com/humandebri/ic-imajev) — INT8 quantized 4B decision inference runtime in Rust/Wasm with Python client & React Web Worker UI.
-- 🔎 [ic-embeddings](https://github.com/humandebri/ic-embeddings) — Serverless multilingual text embedding inference (384-dim vectors) running on Rust/Wasm canisters.
 - ✅ [formal-verify](https://github.com/humandebri/formal-verify) — Counterexample-driven formal verification orchestrator for coding agents (Z3/cvc5, Quint, Verus, Kani, Lean 4).
-- ⚡ [IC-Laya](https://github.com/humandebri/IC-Laya) — W8A8 INT8 typed-decision inference in Rust and Internet Computer canisters.
+- 🧠 [ic-imajev](https://github.com/humandebri/ic-imajev) — INT8 quantized 4B decision inference runtime in Rust/Wasm with Python client & React Web Worker playground.
+- 🔎 [ic-embeddings](https://github.com/humandebri/ic-embeddings) — Serverless multilingual text embedding inference (384-dim vectors) in Rust/Wasm.
 
 ## CAD & Domain Tooling
 
-- 📐 [CAD](https://github.com/humandebri/CAD) — Git-native CAD source tooling for Jw_cad-style 2D architectural drafting in Rust (transactional editing, schema contracts, Git review, styled PDF output).
+- 📐 [CAD](https://github.com/humandebri/CAD) — Git-native CAD source tooling for Jw_cad-style 2D architectural drafting in Rust (AI-editable NDJSON/TOML source, transactional editor, Git review, styled PDF/SVG output).
 
-## Systems & Infrastructure
+## Full-Stack Web & Data
 
-- 🗄️ [ic-sqlite-vfs](https://github.com/humandebri/ic-sqlite-vfs) — Custom SQLite VFS backed by Internet Computer stable memory (published on crates.io).
-- 🧩 [ic-cell](https://github.com/humandebri/ic-cell) — Self-hosted Durable Objects runtime combining `celld` and `ic-sqlite-vfs`.
-- 🔥 [ic-hono](https://github.com/humandebri/ic-hono) — Worker-compatible Hono runtime for ICP canisters.
-- ⛓️ [Kasane](https://github.com/humandebri/Kasane) — EVM-compatible execution environment built on IC canisters.
+- 🚌 [route-bus](https://github.com/humandebri/route-bus) — Nationwide sightseeing bus route map app built with TanStack Start, React, TypeScript, MapLibre, Cloudflare Workers / D1 / R2, and Python data pipelines ([live demo](https://route-bus.dreamvault.workers.dev)).
 
-## Native Applications
+## Systems & Storage Infrastructure
 
-- 🍎 [ICNativeClient](https://github.com/humandebri/ICNativeClient) — Swift package for calling Internet Computer canisters from native Apple apps.
-- 📱 [TAGGR for iOS](https://github.com/humandebri/taggr-ios) — Native iOS client for the TAGGR social network.
+- 🗄️ [ic-sqlite-vfs](https://github.com/humandebri/ic-sqlite-vfs) — Custom SQLite VFS (`sqlite3_vfs`) written in Rust for persistent Wasm virtual memory (published on crates.io).
+- 🧩 [ic-cell](https://github.com/humandebri/ic-cell) — Self-hosted Durable Objects runtime combining `celld` and a custom Rust SQLite VFS.
+- 🔥 [ic-hono](https://github.com/humandebri/ic-hono) — Worker-compatible Hono runtime in Rust/Wasm.
