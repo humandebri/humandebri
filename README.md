@@ -4,6 +4,8 @@ I'm **hude** ([@humandebri](https://github.com/humandebri)) — a backend / full
 
 I build **AI agent tooling, full-stack web apps, systems/storage runtimes, and Git-native CAD** — primarily in **Rust, TypeScript, and Python**.
 
+- **Portfolio**: [portfolio.hude.workers.dev](https://portfolio.hude.workers.dev) (JA / EN)
+
 ## Tech Stack
 
 - **Core**: Rust, TypeScript, Python
